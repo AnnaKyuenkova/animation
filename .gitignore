@@ -1,0 +1,21 @@
+# .gitignore
+# Manim generated files
+media/
+__pycache__/
+*.mp4
+*.png
+*.svg
+*.log
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
